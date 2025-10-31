@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" prefHeight="500.0" prefWidth="400.0" spacing="20.0" xmlns="http://javafx.com/javafx/21.0.0" xmlns:fx="http://javafx.com/fxml/1">
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+   <children>
+      <Label styleClass="header" text="Component Demo">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label text="This screen demonstrates the reusable components." />
+      
+      <!-- Buttons section -->
+      <Label styleClass="subheader" text="Buttons" />
+      
+      <!-- Primary and Secondary buttons will be added programmatically -->
+      
+      <HBox spacing="10.0" alignment="CENTER">
+         <children>
+            <!-- Buttons will be added here programmatically -->
+         </children>
+      </HBox>
+      
+      <!-- Text Fields section -->
+      <Label styleClass="subheader" text="Text Fields" />
+      
+      <!-- Text fields will be added programmatically -->
+      
+      <VBox spacing="10.0" alignment="CENTER">
+         <children>
+            <!-- Text fields will be added here programmatically -->
+         </children>
+      </VBox>
+      
+      <!-- Cards section -->
+      <Label styleClass="subheader" text="Cards" />
+      
+      <!-- Cards will be added programmatically -->
+      
+      <VBox spacing="10.0" alignment="CENTER">
+         <children>
+            <!-- Cards will be added here programmatically -->
+         </children>
+      </VBox>
+   </children>
+</VBox>

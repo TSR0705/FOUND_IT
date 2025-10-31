@@ -1,0 +1,46 @@
+/* Image Upload Styles */
+
+.drop-zone {
+    -fx-border-color: #ccc;
+    -fx-border-width: 2px;
+    -fx-border-style: dashed;
+    -fx-background-color: #fafafa;
+    -fx-alignment: center;
+    -fx-padding: 16px;
+    -fx-text-fill: #555;
+}
+
+.drop-zone:hover {
+    -fx-border-color: #2196F3;
+    -fx-background-color: #f0f8ff;
+}
+
+.drop-zone-active {
+    -fx-border-color: #2196F3;
+    -fx-border-width: 2px;
+    -fx-border-style: dashed;
+    -fx-background-color: #e3f2fd;
+}
+
+.drop-zone:focus-visible {
+    -fx-border-color: #4CAF50;
+    -fx-border-width: 3px;
+}
+
+.thumbnail-container {
+    -fx-padding: 4px 0 4px 0;
+}
+
+.thumbnail {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 6, 0, 2, 2);
+    -fx-cursor: hand;
+}
+
+.thumbnail:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 8, 0, 3, 3);
+}
+
+.thumbnail:focus-visible {
+    -fx-border-color: #4CAF50;
+    -fx-border-width: 2px;
+}

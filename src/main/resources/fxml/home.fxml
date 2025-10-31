@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="20.0" xmlns="http://javafx.com/javafx/21.0.0" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.foundit.controllers.HomeController">
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+   <children>
+      <HBox alignment="CENTER" spacing="10.0">
+         <children>
+            <Label fx:id="welcomeLabel" styleClass="welcome-label" text="FoundIt Home">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Label>
+            <Region HBox.hgrow="ALWAYS" />
+            <Label fx:id="notificationBell" styleClass="notification-bell" text="🔔" onMouseClicked="#handleNotificationBellClick">
+               <HBox.margin>
+                  <Insets right="5.0" />
+               </HBox.margin>
+            </Label>
+            <Label fx:id="notificationCount" styleClass="notification-count" text="0" visible="false" />
+         </children>
+      </HBox>
+      
+      <!-- Desktop Grid Layout -->
+      <GridPane fx:id="desktopLayout" hgap="20.0" vgap="20.0" VBox.vgrow="ALWAYS">
+         <columnConstraints>
+            <ColumnConstraints hgrow="ALWAYS" minWidth="150.0" />
+            <ColumnConstraints hgrow="ALWAYS" minWidth="150.0" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints minHeight="60.0" vgrow="ALWAYS" />
+            <RowConstraints minHeight="60.0" vgrow="ALWAYS" />
+            <RowConstraints minHeight="60.0" vgrow="ALWAYS" />
+            <RowConstraints minHeight="60.0" vgrow="ALWAYS" />
+         </rowConstraints>
+         <children>
+            <Button fx:id="profileButton" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleProfile" styleClass="card-button" text="My Profile" accessibleRole="BUTTON" accessibleText="View and edit your profile" GridPane.hgrow="ALWAYS" GridPane.vgrow="ALWAYS">
+               <graphic>
+                  <Label styleClass="icon-label" text="👤" />
+               </graphic>
+            </Button>
+            <Button fx:id="reportLostItemButton" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleReportLostItem" styleClass="card-button,card-button-lost" text="Report Lost Item" accessibleRole="BUTTON" accessibleText="Report a lost item" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS" GridPane.vgrow="ALWAYS">
+               <graphic>
+                  <Label styleClass="icon-label" text="❌" />
+               </graphic>
+            </Button>
+            <Button fx:id="reportFoundItemButton" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleReportFoundItem" styleClass="card-button,card-button-found" text="Report Found Item" accessibleRole="BUTTON" accessibleText="Report a found item" GridPane.rowIndex="1" GridPane.hgrow="ALWAYS" GridPane.vgrow="ALWAYS">
+               <graphic>
+                  <Label styleClass="icon-label" text="✅" />
+               </graphic>
+            </Button>
+            <Button fx:id="searchItemsButton" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleSearchItems" styleClass="card-button" text="Search Items" accessibleRole="BUTTON" accessibleText="Search for lost or found items" GridPane.columnIndex="1" GridPane.rowIndex="1" GridPane.hgrow="ALWAYS" GridPane.vgrow="ALWAYS">
+               <graphic>
+                  <Label styleClass="icon-label" text="🔍" />
+               </graphic>
+            </Button>
+            <Button fx:id="myReportsButton" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleMyReports" styleClass="card-button" text="My Reports" accessibleRole="BUTTON" accessibleText="View your reported items" GridPane.rowIndex="2" GridPane.hgrow="ALWAYS" GridPane.vgrow="ALWAYS">
+               <graphic>
+                  <Label styleClass="icon-label" text="📋" />
+               </graphic>
+            </Button>
+            <Button fx:id="settingsButton" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleSettings" styleClass="card-button" text="Settings" accessibleRole="BUTTON" accessibleText="Application settings" GridPane.columnIndex="1" GridPane.rowIndex="2" GridPane.hgrow="ALWAYS" GridPane.vgrow="ALWAYS">
+               <graphic>
+                  <Label styleClass="icon-label" text="⚙️" />
+               </graphic>
+            </Button>
+            <Button fx:id="themeToggleButton" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleToggleTheme" styleClass="card-button" text="Switch Theme" accessibleRole="BUTTON" accessibleText="Toggle between light, dark, and high contrast themes" GridPane.rowIndex="3" GridPane.hgrow="ALWAYS" GridPane.vgrow="ALWAYS">
+               <graphic>
+                  <Label styleClass="icon-label" text="🌓" />
+               </graphic>
+            </Button>
+            <Button fx:id="logoutButton" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleLogout" styleClass="card-button,card-button-danger" text="Logout" accessibleRole="BUTTON" accessibleText="Logout from your account" GridPane.columnIndex="1" GridPane.rowIndex="3" GridPane.hgrow="ALWAYS" GridPane.vgrow="ALWAYS">
+               <graphic>
+                  <Label styleClass="icon-label" text="🚪" />
+               </graphic>
+            </Button>
+         </children>
+      </GridPane>
+      
+      <!-- Mobile Layout (Hidden by default, shown via controller) -->
+      <VBox fx:id="mobileLayout" alignment="CENTER" spacing="15.0" visible="false">
+         <children>
+            <Button fx:id="profileButtonMobile" mnemonicParsing="false" onAction="#handleProfile" prefHeight="50.0" prefWidth="250.0" styleClass="card-button" text="My Profile" accessibleRole="BUTTON" accessibleText="View and edit your profile">
+               <graphic>
+                  <Label styleClass="icon-label" text="👤" />
+               </graphic>
+            </Button>
+            <Button fx:id="reportLostItemButtonMobile" mnemonicParsing="false" onAction="#handleReportLostItem" prefHeight="50.0" prefWidth="250.0" styleClass="card-button,card-button-lost" text="Report Lost Item" accessibleRole="BUTTON" accessibleText="Report a lost item">
+               <graphic>
+                  <Label styleClass="icon-label" text="❌" />
+               </graphic>
+            </Button>
+            <Button fx:id="reportFoundItemButtonMobile" mnemonicParsing="false" onAction="#handleReportFoundItem" prefHeight="50.0" prefWidth="250.0" styleClass="card-button,card-button-found" text="Report Found Item" accessibleRole="BUTTON" accessibleText="Report a found item">
+               <graphic>
+                  <Label styleClass="icon-label" text="✅" />
+               </graphic>
+            </Button>
+            <Button fx:id="searchItemsButtonMobile" mnemonicParsing="false" onAction="#handleSearchItems" prefHeight="50.0" prefWidth="250.0" styleClass="card-button" text="Search Items" accessibleRole="BUTTON" accessibleText="Search for lost or found items">
+               <graphic>
+                  <Label styleClass="icon-label" text="🔍" />
+               </graphic>
+            </Button>
+            <Button fx:id="myReportsButtonMobile" mnemonicParsing="false" onAction="#handleMyReports" prefHeight="50.0" prefWidth="250.0" styleClass="card-button" text="My Reports" accessibleRole="BUTTON" accessibleText="View your reported items">
+               <graphic>
+                  <Label styleClass="icon-label" text="📋" />
+               </graphic>
+            </Button>
+            <Button fx:id="settingsButtonMobile" mnemonicParsing="false" onAction="#handleSettings" prefHeight="50.0" prefWidth="250.0" styleClass="card-button" text="Settings" accessibleRole="BUTTON" accessibleText="Application settings">
+               <graphic>
+                  <Label styleClass="icon-label" text="⚙️" />
+               </graphic>
+            </Button>
+            <Button fx:id="themeToggleButtonMobile" mnemonicParsing="false" onAction="#handleToggleTheme" prefHeight="50.0" prefWidth="250.0" styleClass="card-button" text="Switch Theme" accessibleRole="BUTTON" accessibleText="Toggle between light, dark, and high contrast themes">
+               <graphic>
+                  <Label styleClass="icon-label" text="🌓" />
+               </graphic>
+            </Button>
+            <Button fx:id="logoutButtonMobile" mnemonicParsing="false" onAction="#handleLogout" prefHeight="50.0" prefWidth="250.0" styleClass="card-button,card-button-danger" text="Logout" accessibleRole="BUTTON" accessibleText="Logout from your account">
+               <graphic>
+                  <Label styleClass="icon-label" text="🚪" />
+               </graphic>
+            </Button>
+         </children>
+      </VBox>
+   </children>
+</VBox>

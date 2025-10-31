@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.control.Pagination?>
+
+<ScrollPane fitToWidth="true" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" xmlns="http://javafx.com/javafx/21.0.0" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.foundit.controllers.SearchItemController">
+   <content>
+      <VBox alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="15.0">
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+         <children>
+            <Label styleClass="header" text="Search Items">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Label>
+            
+            <!-- Filters Section -->
+            <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="10.0" styleClass="filter-section" VBox.vgrow="ALWAYS">
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+               <children>
+                  <Label styleClass="subheader" text="Filters" />
+                  
+                  <GridPane hgap="10.0" vgap="10.0" VBox.vgrow="ALWAYS">
+                    <columnConstraints>
+                      <ColumnConstraints hgrow="ALWAYS" minWidth="10.0" />
+                      <ColumnConstraints hgrow="ALWAYS" minWidth="10.0" />
+                    </columnConstraints>
+                    <children>
+                        <VBox spacing="5.0" GridPane.hgrow="ALWAYS">
+                           <children>
+                              <Label text="Category:" />
+                              <ComboBox fx:id="categoryComboBox" maxWidth="1.7976931348623157E308" VBox.vgrow="ALWAYS" />
+                           </children>
+                        </VBox>
+                        <VBox spacing="5.0" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS">
+                           <children>
+                              <Label text="Type:" />
+                              <ComboBox fx:id="typeComboBox" maxWidth="1.7976931348623157E308" VBox.vgrow="ALWAYS" />
+                           </children>
+                        </VBox>
+                        <VBox spacing="5.0" GridPane.rowIndex="1" GridPane.hgrow="ALWAYS">
+                           <children>
+                              <Label text="Location:" />
+                              <TextField fx:id="locationField" maxWidth="1.7976931348623157E308" VBox.vgrow="ALWAYS" />
+                           </children>
+                        </VBox>
+                        <VBox spacing="5.0" GridPane.columnIndex="1" GridPane.rowIndex="1" GridPane.hgrow="ALWAYS">
+                           <children>
+                              <Label text="Keyword:" />
+                              <TextField fx:id="keywordField" maxWidth="1.7976931348623157E308" VBox.vgrow="ALWAYS" />
+                           </children>
+                        </VBox>
+                        <VBox spacing="5.0" GridPane.rowIndex="2" GridPane.hgrow="ALWAYS">
+                           <children>
+                              <Label text="Start Date:" />
+                              <DatePicker fx:id="startDatePicker" maxWidth="1.7976931348623157E308" VBox.vgrow="ALWAYS" />
+                           </children>
+                        </VBox>
+                        <VBox spacing="5.0" GridPane.columnIndex="1" GridPane.rowIndex="2" GridPane.hgrow="ALWAYS">
+                           <children>
+                              <Label text="End Date:" />
+                              <DatePicker fx:id="endDatePicker" maxWidth="1.7976931348623157E308" VBox.vgrow="ALWAYS" />
+                           </children>
+                        </VBox>
+                    </children>
+                  </GridPane>
+                  
+                  <!-- Additional Filters -->
+                  <HBox alignment="CENTER_LEFT" spacing="10.0">
+                     <children>
+                        <Label text="Filter by:" />
+                        <ComboBox fx:id="filterComboBox" prefWidth="150.0" />
+                        <Label text="Sort by:" />
+                        <ComboBox fx:id="sortComboBox" prefWidth="150.0" />
+                     </children>
+                  </HBox>
+                  
+                  <HBox alignment="CENTER" spacing="20.0">
+                     <children>
+                        <Button fx:id="searchButton" mnemonicParsing="false" onAction="#handleSearch" prefHeight="40.0" prefWidth="150.0" styleClass="button" text="Search" />
+                        <Button fx:id="clearButton" mnemonicParsing="false" onAction="#handleClear" prefHeight="40.0" prefWidth="150.0" styleClass="button-secondary" text="Clear Filters" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            
+            <!-- Search History Section -->
+            <VBox fx:id="searchHistoryContainer" spacing="5.0">
+               <children>
+                  <HBox alignment="CENTER_LEFT" spacing="10.0">
+                     <children>
+                        <Label styleClass="subheader" text="Recent Searches" />
+                        <Button fx:id="clearHistoryButton" mnemonicParsing="false" onAction="#handleClearHistory" styleClass="button-secondary" text="Clear History" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            
+            <!-- Results Section -->
+            <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="10.0" VBox.vgrow="ALWAYS">
+               <children>
+                  <Label styleClass="subheader" text="Results" />
+                  <Label fx:id="loadingLabel" styleClass="loading-text" text="Loading..." visible="false" />
+                  <ScrollPane fitToWidth="true" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" VBox.vgrow="ALWAYS">
+                     <content>
+                        <VBox fx:id="resultsContainer" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="10.0" />
+                     </content>
+                  </ScrollPane>
+               </children>
+            </VBox>
+            
+            <!-- Pagination Section -->
+            <HBox fx:id="paginationContainer" alignment="CENTER">
+               <children>
+                  <Pagination fx:id="pagination" maxPageIndicatorCount="5" />
+               </children>
+            </HBox>
+            
+            <!-- Back Button -->
+            <HBox alignment="CENTER">
+               <children>
+                  <Button fx:id="backButton" mnemonicParsing="false" onAction="#handleBack" prefHeight="40.0" prefWidth="150.0" styleClass="button-danger" text="Back to Home" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </content>
+</ScrollPane>

@@ -1,0 +1,39 @@
+/* Validation error styles */
+
+.error-container {
+    -fx-alignment: center-left;
+    -fx-spacing: 5px;
+}
+
+.error-icon {
+    -fx-background-color: #f44336;
+    -fx-text-fill: white;
+    -fx-padding: 2px 6px;
+    -fx-background-radius: 10px;
+    -fx-font-weight: bold;
+}
+
+.error-message {
+    -fx-text-fill: #f44336;
+    -fx-font-size: 14px;
+}
+
+/* Input field with error */
+.error-field {
+    -fx-border-color: #f44336;
+    -fx-border-width: 2px;
+    -fx-border-radius: 4px;
+}
+
+/* Input field with success */
+.success-field {
+    -fx-border-color: #4CAF50;
+    -fx-border-width: 2px;
+    -fx-border-radius: 4px;
+}
+
+/* Focus states for accessibility */
+.error-field:focus-visible {
+    -fx-border-color: #f44336;
+    -fx-border-width: 3px;
+}

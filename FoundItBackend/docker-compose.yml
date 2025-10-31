@@ -1,0 +1,15 @@
+services:
+  backend:
+    build: .
+    ports:
+      - "7000:7000"
+    volumes:
+      - ./foundit.db:/app/foundit.db
+      - ./images:/app/images
+    environment:
+      - JAVA_OPTS=-Xmx512m
+    # Add security options
+    security_opt:
+      - no-new-privileges:true
+    # Run as non-root user (matching our Dockerfile)
+    user: "1001:1001"

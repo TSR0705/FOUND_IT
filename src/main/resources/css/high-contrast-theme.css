@@ -1,0 +1,360 @@
+.root {
+    /* High contrast theme tokens */
+    -fx-primary: #0000ff;
+    -fx-primary-hover: #3333ff;
+    -fx-secondary: #00ff00;
+    -fx-secondary-hover: #33ff33;
+    -fx-warning: #ffff00;
+    -fx-warning-hover: #ffff33;
+    -fx-danger: #ff0000;
+    -fx-danger-hover: #ff3333;
+    -fx-background: #000000;
+    -fx-surface: #000000;
+    -fx-text-primary: #ffffff;
+    -fx-text-secondary: #ffffff;
+    -fx-text-disabled: #aaaaaa;
+    -fx-border: #ffffff;
+    -fx-border-light: #ffffff;
+    -fx-radius-small: 0px;
+    -fx-radius-medium: 0px;
+    -fx-radius-large: 0px;
+    -fx-shadow-small: dropshadow(gaussian, rgba(255,255,255,0.3), 2, 0, 0, 0);
+    -fx-shadow-medium: dropshadow(gaussian, rgba(255,255,255,0.5), 4, 0, 1, 1);
+    -fx-shadow-large: dropshadow(gaussian, rgba(255,255,255,0.7), 8, 0, 2, 2);
+    -fx-shadow-hover: dropshadow(gaussian, rgba(255,255,255,0.6), 6, 0, 1, 1);
+    
+    -fx-background-color: -fx-background;
+}
+
+.label {
+    -fx-font-size: 16px;
+    -fx-text-fill: -fx-text-primary;
+    -fx-font-weight: bold;
+}
+
+/* Modern rounded buttons with hover effects */
+.button {
+    -fx-background-color: -fx-primary;
+    -fx-text-fill: -fx-text-primary;
+    -fx-font-weight: bold;
+    -fx-background-radius: 0px;
+    -fx-border-radius: 0px;
+    -fx-padding: 10px 20px;
+    -fx-effect: -fx-shadow-medium;
+    -fx-cursor: hand;
+    -fx-border-color: -fx-border;
+    -fx-border-width: 2px;
+}
+
+.button:hover {
+    -fx-background-color: -fx-primary-hover;
+    -fx-effect: -fx-shadow-hover;
+    -fx-border-width: 3px;
+}
+
+.button:pressed {
+    -fx-effect: -fx-shadow-small;
+    -fx-border-width: 1px;
+}
+
+/* Secondary button style */
+.button-secondary {
+    -fx-background-color: -fx-secondary;
+    -fx-text-fill: -fx-background;
+}
+
+.button-secondary:hover {
+    -fx-background-color: -fx-secondary-hover;
+}
+
+/* Warning button style */
+.button-warning {
+    -fx-background-color: -fx-warning;
+    -fx-text-fill: -fx-background;
+}
+
+.button-warning:hover {
+    -fx-background-color: -fx-warning-hover;
+}
+
+/* Danger button style */
+.button-danger {
+    -fx-background-color: -fx-danger;
+    -fx-text-fill: -fx-text-primary;
+}
+
+.button-danger:hover {
+    -fx-background-color: -fx-danger-hover;
+}
+
+/* Small buttons */
+.button-small {
+    -fx-background-color: -fx-primary;
+    -fx-text-fill: -fx-text-primary;
+    -fx-font-weight: bold;
+    -fx-background-radius: 0px;
+    -fx-border-radius: 0px;
+    -fx-padding: 5px 10px;
+    -fx-effect: -fx-shadow-small;
+    -fx-cursor: hand;
+    -fx-border-color: -fx-border;
+    -fx-border-width: 1px;
+    -fx-font-size: 12px;
+}
+
+.button-small:hover {
+    -fx-background-color: -fx-primary-hover;
+    -fx-effect: -fx-shadow-hover;
+    -fx-border-width: 2px;
+}
+
+.button-small-danger {
+    -fx-background-color: -fx-danger;
+    -fx-text-fill: -fx-text-primary;
+    -fx-font-weight: bold;
+    -fx-background-radius: 0px;
+    -fx-border-radius: 0px;
+    -fx-padding: 5px 10px;
+    -fx-effect: -fx-shadow-small;
+    -fx-cursor: hand;
+    -fx-border-color: -fx-border;
+    -fx-border-width: 1px;
+    -fx-font-size: 12px;
+}
+
+.button-small-danger:hover {
+    -fx-background-color: -fx-danger-hover;
+    -fx-effect: -fx-shadow-hover;
+    -fx-border-width: 2px;
+}
+
+/* Input fields with rounded corners */
+.text-field, .text-area, .date-picker {
+    -fx-border-color: -fx-border;
+    -fx-border-radius: 0px;
+    -fx-background-radius: 0px;
+    -fx-padding: 8px 12px;
+    -fx-background-color: -fx-surface;
+    -fx-text-fill: -fx-text-primary;
+    -fx-border-width: 2px;
+}
+
+.text-field:focused, .text-area:focused, .date-picker:focused {
+    -fx-border-color: -fx-primary;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 255, 0.8), 6, 0, 0, 0);
+    -fx-border-width: 3px;
+}
+
+.combo-box {
+    -fx-border-radius: 0px;
+    -fx-background-radius: 0px;
+    -fx-border-color: -fx-border;
+    -fx-border-width: 2px;
+}
+
+.combo-box .arrow-button {
+    -fx-background-radius: 0 0 0 0;
+    -fx-border-color: -fx-border;
+}
+
+/* List views */
+.list-view {
+    -fx-border-color: -fx-border;
+    -fx-border-radius: 0px;
+    -fx-background-radius: 0px;
+    -fx-background-color: -fx-surface;
+    -fx-border-width: 2px;
+}
+
+/* Modern cards for items */
+.card {
+    -fx-background-color: -fx-surface;
+    -fx-background-radius: 0px;
+    -fx-border-radius: 0px;
+    -fx-effect: -fx-shadow-large;
+    -fx-padding: 20px;
+    -fx-border-color: -fx-border;
+    -fx-border-width: 2px;
+}
+
+.card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(255,255,255,0.8), 10, 0, 3, 3);
+    -fx-border-width: 3px;
+}
+
+/* Color-coded statuses */
+.status-lost {
+    -fx-background-color: #330000;
+    -fx-text-fill: #ff9999;
+    -fx-border-color: #ff0000;
+    -fx-border-width: 2px;
+    -fx-padding: 5px 10px;
+    -fx-background-radius: 0px;
+    -fx-border-radius: 0px;
+    -fx-font-weight: bold;
+}
+
+.status-found {
+    -fx-background-color: #003300;
+    -fx-text-fill: #99ff99;
+    -fx-border-color: #00ff00;
+    -fx-border-width: 2px;
+    -fx-padding: 5px 10px;
+    -fx-background-radius: 0px;
+    -fx-border-radius: 0px;
+    -fx-font-weight: bold;
+}
+
+.status-matched {
+    -fx-background-color: #333300;
+    -fx-text-fill: #ffff99;
+    -fx-border-color: #ffff00;
+    -fx-border-width: 2px;
+    -fx-padding: 5px 10px;
+    -fx-background-radius: 0px;
+    -fx-border-radius: 0px;
+    -fx-font-weight: bold;
+}
+
+/* Headers and titles */
+.header {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-text-primary;
+}
+
+.subheader {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-text-primary;
+}
+
+/* Filter sections */
+.filter-section {
+    -fx-background-color: -fx-surface;
+    -fx-background-radius: 0px;
+    -fx-border-radius: 0px;
+    -fx-effect: -fx-shadow-medium;
+    -fx-padding: 20px;
+    -fx-border-color: -fx-border;
+    -fx-border-width: 2px;
+}
+
+/* Welcome label */
+.welcome-label {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-primary;
+}
+
+/* Image placeholders */
+.image-placeholder {
+    -fx-background-color: #111111;
+    -fx-background-radius: 0px;
+    -fx-border-radius: 0px;
+    -fx-padding: 25px;
+    -fx-alignment: center;
+    -fx-text-fill: -fx-text-disabled;
+    -fx-border-color: -fx-border;
+    -fx-border-width: 2px;
+}
+
+/* Loading shimmer effect */
+.loading-shimmer {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #111111, #000000, #111111);
+    -fx-background-insets: 0;
+    -fx-background-radius: 0px;
+    -fx-border-radius: 0px;
+    -fx-border-color: -fx-border;
+    -fx-border-width: 1px;
+}
+
+.loading-shimmer-animated {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #111111, #000000, #111111);
+    -fx-background-insets: 0;
+    -fx-background-radius: 0px;
+    -fx-border-radius: 0px;
+    -fx-animation: shimmer-animation 1.5s infinite linear;
+    -fx-border-color: -fx-border;
+    -fx-border-width: 1px;
+}
+
+@keyframes shimmer-animation {
+    0% { -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #111111, #000000, #111111); }
+    50% { -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #000000, #111111, #000000); }
+    100% { -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #111111, #000000, #111111); }
+}
+
+/* Loading container */
+.loading-container {
+    -fx-alignment: center;
+    -fx-spacing: 15px;
+}
+
+.loading-text {
+    -fx-text-fill: -fx-text-primary;
+    -fx-font-style: italic;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+/* Pagination control */
+.pagination {
+    -fx-background-color: transparent;
+}
+
+.pagination .page {
+    -fx-background-color: -fx-surface;
+    -fx-border-color: -fx-border;
+    -fx-border-radius: 0px;
+    -fx-background-radius: 0px;
+    -fx-border-width: 2px;
+}
+
+.pagination .page:selected {
+    -fx-background-color: -fx-primary;
+    -fx-text-fill: -fx-text-primary;
+    -fx-border-width: 3px;
+}
+
+.pagination .left-arrow, .pagination .right-arrow {
+    -fx-background-color: -fx-surface;
+    -fx-border-color: -fx-border;
+    -fx-border-radius: 0px;
+    -fx-background-radius: 0px;
+    -fx-border-width: 2px;
+}
+
+.pagination .left-arrow:hover, .pagination .right-arrow:hover {
+    -fx-background-color: -fx-primary-hover;
+    -fx-border-width: 3px;
+}
+
+/* Auto-complete suggestions */
+.suggestion-list {
+    -fx-background-color: -fx-surface;
+    -fx-border-color: -fx-primary;
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 255, 0.8), 6, 0, 0, 0);
+    -fx-pref-width: 200px;
+}
+
+.suggestion-list .list-cell {
+    -fx-background-color: -fx-surface;
+    -fx-text-fill: -fx-text-primary;
+    -fx-padding: 5px 10px;
+    -fx-border-width: 1px;
+    -fx-border-color: -fx-border-light;
+}
+
+.suggestion-list .list-cell:hover {
+    -fx-background-color: -fx-primary;
+    -fx-text-fill: -fx-text-primary;
+    -fx-border-width: 2px;
+}
+
+.suggestion-list .list-cell:selected {
+    -fx-background-color: -fx-primary-hover;
+    -fx-text-fill: -fx-text-primary;
+    -fx-border-width: 2px;
+}
